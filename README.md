@@ -364,36 +364,7 @@ Note: Transpose takes O(c × p) time because the program scans all stored elemen
 - Addition expects triplet entries in row-major order, which is produced by the input loops.
 
 ---
-
-🎓 15. Viva Questions
-
-<details>
-<summary><b>1. What is a sparse matrix?</b></summary>A matrix in which most elements are zero. It stores only non-zero values and their positions to save storage.
-
-</details><details>
-<summary><b>2. Which representation is used?</b></summary>Triplet representation, which stores row, column and value.
-
-</details><details>
-<summary><b>3. Which functions are used?</b></summary>main(), display(), addition() and transpose().
-
-</details><details>
-<summary><b>4. Which header file is used?</b></summary>stdio.h, which provides printf() and scanf().
-
-</details><details>
-<summary><b>5. Is dynamic memory allocation used?</b></summary>No. The program uses fixed-size arrays. Input is provided at runtime, but malloc() and free() are not used.
-
-</details><details>
-<summary><b>6. Why is the first row special?</b></summary>It stores the total number of rows, columns and non-zero elements. It is called the header row.
-
-</details><details>
-<summary><b>7. What happens if matrix dimensions are different?</b></summary>The addition function prints that addition is not possible and sets sum[0][2] to -1.
-
-</details><details>
-<summary><b>8. What is transpose?</b></summary>Transpose interchanges rows and columns. In triplet representation, row and column values are swapped.
-
-</details>---
-
-👨‍💻 16. Author
+👨‍💻 15. Author
 
 Your Name
 
